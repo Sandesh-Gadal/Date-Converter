@@ -1,2 +1,15 @@
+# Composer
 /vendor/
 composer.lock
+
+# Local manual-test page (see README) - not part of the package
+/index.php
+
+# PHPUnit cache
+/.phpunit.result.cache
+/.phpunit.cache/
+
+# Editor / OS
+.idea/
+.vscode/
+.DS_Store

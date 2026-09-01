@@ -1,12 +1,12 @@
 {
-    "name": "hexaamcs/bs-date-converter",
+    "name": "sandesh/bs-date-converter",
     "description": "Lightweight AD (Gregorian) <-> Bikram Sambat (BS) date conversion for PHP, verified against hamropatro.com.",
     "type": "library",
     "license": "MIT",
     "authors": [
         {
             "name": "Sandesh Gadal",
-            "email": "hexaamcs@gmail.com"
+            "email": "gadalsandesh123@gmail.com"
         }
     ],
     "require": {
@@ -14,7 +14,15 @@
     },
     "autoload": {
         "psr-4": {
-            "Hexaamcs\\BsDateConverter\\": "src/"
+            "Sandesh\\BsDateConverter\\": "src/"
         }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Sandesh\\BsDateConverter\\Tests\\": "tests/"
+        }
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^13.3"
     }
 }
